@@ -1,0 +1,90 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #F5F7FA;
+  color: #333;
+}
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+.nav{
+    width: 400px;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    border-radius: 10px;
+     background-color: #27AE60;
+    color: white;
+}
+.nav .head{
+    text-align: center;
+    /* font-weight: 2000; */
+    font-size: 3rem;
+}
+.head::after {
+  content: "🔗";
+  margin-left: 10px;
+  font-size: 2.5rem;
+  vertical-align: middle;
+}
+.main .welcome{
+  /* border: 2px solid #2ECC71; */
+  width: 800px;
+  height: 100px;
+  margin: auto;
+  margin-top: 50px;
+  
+  font-size: 3.5rem;
+  color: #2ECC71;
+  /* background-color: #545252; */
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgb(190, 224, 180), white);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+  display: flex;
+  text-align: center;
+  justify-content: center;
+}
+
+.year{
+  border: 2px solid #27AE60;
+  width: 100px;
+  text-align: center;
+  margin: auto;
+  margin-top: 40px;
+  border-radius: 5px;
+  background-color: #27AE60;
+  color: white;
+  padding: 5px;
+}
+.monthblock{
+  /* border: 2px solid white; */
+  border-radius: 10px;
+  display: grid;
+  gap: 10px;
+  align-items: center;
+  justify-items: center;
+   grid-template-columns: repeat(6, 1fr);
+   width: 70%;
+   margin: auto;
+   margin-top: 20px;
+   background: linear-gradient(135deg, rgb(190, 224, 180), white);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+.monthblock .month{
+  border: 2px solid #2ECC71;
+  margin:10px;
+  cursor: pointer;
+  width: 100px;
+  text-align: center;
+  border-radius: 5px;
+  padding: 5px;
+  background-color: #2ECC71;
+  color: #F5F7FA;
+
+}

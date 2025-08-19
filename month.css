@@ -1,0 +1,236 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #F5F7FA;
+  color: #333;
+}
+h1, h2, h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+.container{
+    /* border: 2px solid black; */
+    margin: auto;
+    width: 500px;
+    /* justify-content: center; */
+    margin-top: 50px;
+    height: 300px;
+}
+.nav{
+  width: 250px;
+  margin: auto;
+}
+.nav h1{
+  border-radius: 10px;
+  padding: 5px;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  border: 2px solid #27AE60;
+  margin: 10px;
+  min-width: 200px;
+  background-color: #27AE60;
+  color: #F5F7FA;
+}
+
+.main{
+  /* border: 2px solid black; */
+  padding: 20px;
+  background: linear-gradient(135deg, rgb(227, 233, 225), white);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+}
+.main table{
+  margin: 5px;
+  width: 400px;
+  height: 150px;
+
+}
+.main table thead,tbody,tr,td{
+  border: 2px solid #27AE60;
+  text-align: center;
+  border-radius: 5px;
+  padding: 3px;
+  /* margin: 5px; */
+  
+}
+.main table tbody,tbody tr,td{
+  background-color: #27AE60;
+  color: #F5F7FA;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.noteBody{
+  /* border: 2px solid black; */
+  width: 80%;
+  min-height: 200px;
+  margin: auto;
+  margin-top:70px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+
+}
+.note{
+  /* border: 2px solid black; */
+  width: 400px;
+  height: 350px;
+  margin: 10px;
+   background: linear-gradient(135deg, rgb(239, 240, 239), white);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+  border-radius: 10px;
+
+}
+
+.noteHead{
+  border: 2px solid #27AE60;
+  width: 200px;
+  text-align: center;
+  margin: auto;
+  margin-top: 8px;
+  /* font-size: medium; */
+  background-color: #27AE60;
+  color: #F5F7FA;
+  border-radius: 5px;
+}
+
+.noteForm{
+  /* border: 2px solid black; */
+  height: 80%;
+  width: 80%;
+  margin: auto;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  /* display: inline; */
+  /* display: block; */
+}
+.noteForm textarea{
+  width: 80%;
+  outline: none;
+  border: 1px solid black;
+  border-radius:5px;
+
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: medium;
+  font-weight: 1000;
+  padding: 10px;
+  /* text-decoration: none; */
+}
+.noteForm button{
+  border: 2px solid #27AE60;
+  margin-top: 10px;
+  width: 60px;
+  padding: 5px;
+  margin: auto;
+  background-color: #27AE60;
+  color: #F5F7FA;
+  font-weight: bold;
+  border-radius: 5px;
+
+}
+.noteForm label{
+  /* border: 2px solid black; */
+  margin: 5px;
+  padding-left: 28px;
+  font-weight: bold;
+
+}
+.noteForm input{
+  width: 20%;
+  margin-left: 30px;
+  display: flex;
+  align-items: center;
+  /* justify-content: start; */
+  font-size: medium;
+  outline: none;
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 5px;
+  font-weight: bold;
+  text-align: center;
+  /* text-decoration: none; */
+}
+.noteForm  select{
+  width: 80%;
+  /* margin: 5px; */
+  margin: auto;
+  padding: 8px;
+  outline: none;
+  border-radius: 5px;
+  border: 1px solid black;
+  font-weight: bold;
+}
+.noteForm  select option{
+  border: 1px solid black;
+  font-weight: bold;
+}
+
+.submitDiv{
+  /* border: 2px solid black; */
+  width: 400px;
+  min-height: 200px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.mainDiv{
+  /* border: 2px solid black; */
+  width: 80%;
+  min-height: 80%;
+  margin: auto;
+  margin-top: 15px;
+  background: linear-gradient(135deg, rgb(239, 240, 239), white);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+  padding: 10px;
+  margin: 20px;
+}
+.mainDiv h3,p{
+  /* border: 2px solid black; */
+  margin: 5px;
+  font-weight: bold;
+}
+.mainDiv p{
+  background-color: #27AE60;
+  width: 80%;
+  padding: 5px;
+  color: #F5F7FA;
+  border-radius:5px;
+  min-height: 30px;
+
+}
+
+.mainDiv .removeButton{
+  border: 2px solid #27AE60;
+  border-radius: 5px;
+  padding: 3px;
+  font-weight: bold;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  margin-top:10px;
+  background-color: #27AE60;
+  color: #F5F7FA;
+  cursor: pointer;
+}
+.marked{
+  background-color: #406041;;
+  border: #2ECC71;
+}

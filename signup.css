@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+.container {
+  border: 2px solid rgba(207, 214, 206, 0.8);
+  width: 350px;
+  height: 450px;
+  margin: auto;
+  margin-top: 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px 5px rgba(207, 214, 206, 0.8);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+input,
+button {
+  margin: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #27ae60;
+  outline: none;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #27ae60;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.head {
+  text-align: center;
+  font-size: 2rem;
+  border: 2px solid #27ae60;
+  border-radius: 10px;
+  width: 230px;
+  margin: auto;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  background-color: #27ae60;
+  color: white;
+}
+
+.head::after {
+  content: "🔗";
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.login-link {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.login-link p,
+.login-link span {
+  margin: 5px;
+  margin-left: 10px;
+}
